@@ -1,0 +1,2 @@
+allowBuilds:
+  "@pnpm.e2e/prepare-script-works@git+https://github.com/pnpm-e2e/prepare-script-works.git": true

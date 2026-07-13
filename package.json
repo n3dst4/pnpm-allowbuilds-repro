@@ -1,0 +1,8 @@
+{
+  "name": "pnpm-allowbuilds-repro",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "@pnpm.e2e/prepare-script-works": "github:pnpm-e2e/prepare-script-works#55416a9c468806a935636c0ad0371a14a64df8c9"
+  }
+}
